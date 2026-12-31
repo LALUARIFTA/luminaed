@@ -1,6 +1,6 @@
 # LuminaEd
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 Dashboard *classroom intelligence* untuk guru: triage tugas harian, jadwal mengajar, beban kerja, dan ringkasan AI dalam satu layar.
 
