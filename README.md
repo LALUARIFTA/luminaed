@@ -2,7 +2,9 @@
 
 Dashboard *classroom intelligence* untuk guru: triage tugas harian, jadwal mengajar, beban kerja, dan ringkasan AI dalam satu layar.
 
-![Preview LuminaEd](docs/preview.webp)
+**[Buka demo LuminaEd](https://laluarifta.github.io/luminaed/)** — pilih **Full Schedule** untuk melihat jadwal mengajar. Gunakan data contoh, bukan data siswa sungguhan.
+
+[![Preview LuminaEd](docs/preview.webp)](https://laluarifta.github.io/luminaed/)
 
 ## Fitur
 
@@ -64,7 +66,7 @@ Lalu buka <http://localhost:8000>.
 
 ### Publikasi dengan GitHub Pages
 
-Push repository ke GitHub, lalu buka **Settings → Pages → Build and deployment**. Pilih **Deploy from a branch**, branch `main`, dan folder `/ (root)`, kemudian simpan. Setelah deployment selesai, situs tersedia di `https://laluarifta.github.io/luminaed/`.
+Push repository ke GitHub, lalu buka **Settings → Pages → Build and deployment**. Pilih **Deploy from a branch**, branch `main`, dan folder `/ (root)`, kemudian simpan. Setelah deployment selesai, buka **Visit site** untuk melihat demo di repositori kamu.
 
 ## Kustomisasi
 
