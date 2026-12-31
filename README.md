@@ -1,5 +1,7 @@
 # LuminaEd
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Dashboard *classroom intelligence* untuk guru: triage tugas harian, jadwal mengajar, beban kerja, dan ringkasan AI dalam satu layar.
 
 **[Buka demo LuminaEd](https://laluarifta.github.io/luminaed/)** — pilih **Full Schedule** untuk melihat jadwal mengajar. Gunakan data contoh, bukan data siswa sungguhan.
